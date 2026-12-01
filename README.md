@@ -18,8 +18,8 @@
   <a href="https://www.qrz.com/db/JF6GXS">
     <img height="20" src="https://img.shields.io/badge/Amateur_Radio-JF6GXS-green?style=flat" />
   </a>
-  <a href="https://x.com/Nekomimichanyo">
-    <img height="20" src="https://img.shields.io/badge/X-@Nekomimichanyo-black?logo=x&logoColor=white&style=flat" />
+  <a href="https://x.com/34osdev_n3">
+    <img height="20" src="https://img.shields.io/badge/X-@34osdev_n3-black?logo=x&logoColor=white&style=flat" />
   </a>
 </p>
 
