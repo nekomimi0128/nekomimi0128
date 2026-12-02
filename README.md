@@ -1,6 +1,7 @@
-# ✨ ねこみみ (nekomimi0128)
+# ねこみみ (nekomimi0128)
 
 アマチュア無線 **JF6GXS** の中の人。Webアプリやツールを作っています。
+自作Linuxディストリビューション「34OS」を開発中（共同開発：白鳳）。
 
 <p align="left">
   <a href="https://github.com/nekomimi0128">
@@ -21,13 +22,17 @@
   <a href="https://x.com/34osdev_n3">
     <img height="20" src="https://img.shields.io/badge/X-@34osdev_n3-black?logo=x&logoColor=white&style=flat" />
   </a>
+  <a href="https://discord.com/users/1421804105717911552">
+    <img height="20" src="https://img.shields.io/badge/Discord-34osdev_n3-5865F2?logo=discord&logoColor=white&style=flat" />
+  </a>
 </p>
 
 ## Links
 
-- 🌐 Website: https://nekomimi0128.com
-- 📻 QRZ.com: https://www.qrz.com/db/JF6GXS
-- 𝕏 X: https://x.com/34osdev_n3
+- Website: https://nekomimi0128.com
+- QRZ.com: https://www.qrz.com/db/JF6GXS
+- X: https://x.com/34osdev_n3
+- Discord: [34osdev_n3](https://discord.com/users/1421804105717911552)
 
 ## Sites
 
@@ -35,24 +40,6 @@
 - [NLog](https://nlog.nekomimi0128.com/) — アマチュア無線の交信ログ管理＋QSLカード作成アプリ
 - [Japaccent](https://japaccent.nekomimi0128.com/) — 日本語アクセント辞書
 
-## 📊 Stats
+## Project(s)
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nekomimi0128&theme=gruvbox)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nekomimi0128&theme=gruvbox)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nekomimi0128&theme=gruvbox)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nekomimi0128&theme=gruvbox)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nekomimi0128&theme=gruvbox&utcOffset=9)
-
-## 🏆 Trophy
-
-![trophy](https://github-profile-trophy-liard.vercel.app/?username=nekomimi0128&theme=gruvbox)
-
-## 🐍 Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekomimi0128/nekomimi0128/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nekomimi0128/nekomimi0128/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nekomimi0128/nekomimi0128/output/github-contribution-grid-snake.svg">
-</picture>
+- [34OS](https://github.com/nekomimi0128/34OS) / Developer
