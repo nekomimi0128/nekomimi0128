@@ -29,9 +29,9 @@
 
 ## Links
 
-- Website: https://nekomimi0128.com
-- QRZ.com: https://www.qrz.com/db/JF6GXS
-- X: https://x.com/34osdev_n3
+- Website: [nekomimi0128.com](https://nekomimi0128.com)
+- QRZ.com: [JF6GXS](https://www.qrz.com/db/JF6GXS)
+- X: [@34osdev_n3](https://x.com/34osdev_n3)
 - Discord: [34osdev_n3](https://discord.com/users/1421804105717911552)
 
 ## Sites
